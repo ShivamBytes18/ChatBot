@@ -2,4 +2,7 @@
 streamlit
 langchain
 langchain-groq
+langchain-chroma
+langchain-community
+fastembed
 python-dotenv
