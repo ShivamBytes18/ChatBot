@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "query": "What is RAG and why does it cut down on made-up answers?",
+    "doc": "01_rag_fundamentals.md",
+    "evidence": [
+      "reduces hallucinations"
+    ]
+  },
+  {
+    "id": 2,
+    "query": "What chunk size and overlap is a sensible starting point?",
+    "doc": "01_rag_fundamentals.md",
+    "evidence": [
+      "around 500 tokens per chunk with an overlap of 50 tokens"
+    ]
+  },
+  {
+    "id": 3,
+    "query": "What does MRR actually measure?",
+    "doc": "01_rag_fundamentals.md",
+    "evidence": [
+      "inverse of the rank of the first relevant result"
+    ]
+  },
+  {
+    "id": 4,
+    "query": "How does a cross-encoder reranker score candidates?",
+    "doc": "01_rag_fundamentals.md",
+    "evidence": [
+      "reads the query and each candidate together"
+    ]
+  },
+  {
+    "id": 5,
+    "query": "What is context pollution in prompts?",
+    "doc": "01_rag_fundamentals.md",
+    "evidence": [
+      "context pollution"
+    ]
+  },
+  {
+    "id": 6,
+    "query": "What should the system do if no passage is similar enough to the question?",
+    "doc": "01_rag_fundamentals.md",
+    "evidence": [
+      "relevance threshold"
+    ]
+  },
+  {
+    "id": 7,
+    "query": "Why do very large chunks hurt retrieval precision?",
+    "doc": "01_rag_fundamentals.md",
+    "evidence": [
+      "blurry average"
+    ]
+  },
+  {
+    "id": 8,
+    "query": "Define hit rate for retrieval evaluation",
+    "doc": "01_rag_fundamentals.md",
+    "evidence": [
+      "whether at least one relevant chunk appears"
+    ]
+  },
+  {
+    "id": 9,
+    "query": "How can I keep my vector data after the app restarts?",
+    "doc": "02_chromadb_guide.md",
+    "evidence": [
+      "persistentclient class stores all data in a directory"
+    ]
+  },
+  {
+    "id": 10,
+    "query": "Which file does Chroma use to hold metadata on disk?",
+    "doc": "02_chromadb_guide.md",
+    "evidence": [
+      "chroma.sqlite3"
+    ]
+  },
+  {
+    "id": 11,
+    "query": "What distance function does Chroma use by default?",
+    "doc": "02_chromadb_guide.md",
+    "evidence": [
+      "l2 for squared euclidean distance, which is the default"
+    ]
+  },
+  {
+    "id": 12,
+    "query": "How do I stop one user from retrieving another user's embeddings?",
+    "doc": "02_chromadb_guide.md",
+    "evidence": [
+      "so that one person can never retrieve"
+    ]
+  },
+  {
+    "id": 13,
+    "query": "What does the HNSW acronym stand for?",
+    "doc": "02_chromadb_guide.md",
+    "evidence": [
+      "hierarchical navigable small world"
+    ]
+  },
+  {
+    "id": 14,
+    "query": "What is the difference between add and upsert?",
+    "doc": "02_chromadb_guide.md",
+    "evidence": [
+      "upsert inserts or overwrites"
+    ]
+  },
+  {
+    "id": 15,
+    "query": "Can a collection hold vectors of different sizes?",
+    "doc": "02_chromadb_guide.md",
+    "evidence": [
+      "same dimensionality"
+    ]
+  },
+  {
+    "id": 16,
+    "query": "Which operators combine several metadata conditions?",
+    "doc": "02_chromadb_guide.md",
+    "evidence": [
+      "$and and $or"
+    ]
+  },
+  {
+    "id": 17,
+    "query": "How is cosine distance related to cosine similarity?",
+    "doc": "02_chromadb_guide.md",
+    "evidence": [
+      "one minus cosine similarity"
+    ]
+  },
+  {
+    "id": 18,
+    "query": "How many dimensions does bge-small produce?",
+    "doc": "03_embeddings_and_bge.md",
+    "evidence": [
+      "384-dimensional vectors"
+    ]
+  },
+  {
+    "id": 19,
+    "query": "What is the longest input a BGE model accepts?",
+    "doc": "03_embeddings_and_bge.md",
+    "evidence": [
+      "at most 512 tokens"
+    ]
+  },
+  {
+    "id": 20,
+    "query": "What happens to text beyond the model's input limit?",
+    "doc": "03_embeddings_and_bge.md",
+    "evidence": [
+      "silently truncated"
+    ]
+  },
+  {
+    "id": 21,
+    "query": "What runtime does FastEmbed use instead of PyTorch?",
+    "doc": "03_embeddings_and_bge.md",
+    "evidence": [
+      "onnx runtime instead of pytorch"
+    ]
+  },
+  {
+    "id": 22,
+    "query": "For normalised BGE vectors, how does cosine similarity relate to the dot product?",
+    "doc": "03_embeddings_and_bge.md",
+    "evidence": [
+      "cosine similarity equals the dot product"
+    ]
+  },
+  {
+    "id": 23,
+    "query": "What similarity scores do unrelated texts usually get?",
+    "doc": "03_embeddings_and_bge.md",
+    "evidence": [
+      "around 0.3 to 0.5"
+    ]
+  },
+  {
+    "id": 24,
+    "query": "What must I do after switching to a different embedding model?",
+    "doc": "03_embeddings_and_bge.md",
+    "evidence": [
+      "re-embed the entire collection"
+    ]
+  },
+  {
+    "id": 25,
+    "query": "How large are the vectors of the biggest BGE model?",
+    "doc": "03_embeddings_and_bge.md",
+    "evidence": [
+      "1024 dimensions"
+    ]
+  },
+  {
+    "id": 26,
+    "query": "What does the k1 parameter in BM25 control?",
+    "doc": "04_bm25_and_hybrid_search.md",
+    "evidence": [
+      "controls term frequency saturation"
+    ]
+  },
+  {
+    "id": 27,
+    "query": "What is the usual default for the b parameter?",
+    "doc": "04_bm25_and_hybrid_search.md",
+    "evidence": [
+      "0.75 being the common default"
+    ]
+  },
+  {
+    "id": 28,
+    "query": "Why shouldn't I simply add BM25 scores to cosine scores?",
+    "doc": "04_bm25_and_hybrid_search.md",
+    "evidence": [
+      "different scales"
+    ]
+  },
+  {
+    "id": 29,
+    "query": "What constant does reciprocal rank fusion normally use?",
+    "doc": "04_bm25_and_hybrid_search.md",
+    "evidence": [
+      "usually 60"
+    ]
+  },
+  {
+    "id": 30,
+    "query": "Give an example where keyword search fails on vocabulary mismatch",
+    "doc": "04_bm25_and_hybrid_search.md",
+    "evidence": [
+      "automobile"
+    ]
+  },
+  {
+    "id": 31,
+    "query": "How many candidates should each retriever return before fusing?",
+    "doc": "04_bm25_and_hybrid_search.md",
+    "evidence": [
+      "about twenty candidates from each retriever"
+    ]
+  },
+  {
+    "id": 32,
+    "query": "Which search engines rank with BM25 out of the box?",
+    "doc": "04_bm25_and_hybrid_search.md",
+    "evidence": [
+      "lucene and elasticsearch"
+    ]
+  },
+  {
+    "id": 33,
+    "query": "What is the purpose of pool_pre_ping?",
+    "doc": "05_mysql_sqlalchemy.md",
+    "evidence": [
+      "test a connection before using it"
+    ]
+  },
+  {
+    "id": 34,
+    "query": "Why should I choose utf8mb4 in MySQL?",
+    "doc": "05_mysql_sqlalchemy.md",
+    "evidence": [
+      "three bytes per character"
+    ]
+  },
+  {
+    "id": 35,
+    "query": "Why can the order of two messages be ambiguous?",
+    "doc": "05_mysql_sqlalchemy.md",
+    "evidence": [
+      "identical timestamps"
+    ]
+  },
+  {
+    "id": 36,
+    "query": "Will create_all change a table that already exists?",
+    "doc": "05_mysql_sqlalchemy.md",
+    "evidence": [
+      "never alters existing tables"
+    ]
+  },
+  {
+    "id": 37,
+    "query": "Which tool handles database schema migrations?",
+    "doc": "05_mysql_sqlalchemy.md",
+    "evidence": [
+      "alembic"
+    ]
+  },
+  {
+    "id": 38,
+    "query": "Why are UUID strings used as primary keys?",
+    "doc": "05_mysql_sqlalchemy.md",
+    "evidence": [
+      "identifiers cannot be guessed"
+    ]
+  },
+  {
+    "id": 39,
+    "query": "What is the safe pattern for using a SQLAlchemy session?",
+    "doc": "05_mysql_sqlalchemy.md",
+    "evidence": [
+      "always close the session in a finally block"
+    ]
+  },
+  {
+    "id": 40,
+    "query": "How do cache_data and cache_resource differ?",
+    "doc": "06_streamlit_guide.md",
+    "evidence": [
+      "returns the same shared object to every session"
+    ]
+  },
+  {
+    "id": 41,
+    "query": "What happens to my variables every time a widget is touched?",
+    "doc": "06_streamlit_guide.md",
+    "evidence": [
+      "variables are therefore reset on every run"
+    ]
+  },
+  {
+    "id": 42,
+    "query": "How do I display LLM tokens as they arrive?",
+    "doc": "06_streamlit_guide.md",
+    "evidence": [
+      "st.write_stream accepts a generator"
+    ]
+  },
+  {
+    "id": 43,
+    "query": "What is the default file size limit for uploads?",
+    "doc": "06_streamlit_guide.md",
+    "evidence": [
+      "200 megabytes"
+    ]
+  },
+  {
+    "id": 44,
+    "query": "Which port does the Streamlit server listen on?",
+    "doc": "06_streamlit_guide.md",
+    "evidence": [
+      "listens on port 8501"
+    ]
+  },
+  {
+    "id": 45,
+    "query": "Which Streamlit call has to come first in the script?",
+    "doc": "06_streamlit_guide.md",
+    "evidence": [
+      "must be the first streamlit command"
+    ]
+  },
+  {
+    "id": 46,
+    "query": "What is an LPU?",
+    "doc": "07_groq_langchain.md",
+    "evidence": [
+      "language processing unit"
+    ]
+  },
+  {
+    "id": 47,
+    "query": "Which HTTP status do I get when I exceed the rate limit?",
+    "doc": "07_groq_langchain.md",
+    "evidence": [
+      "http 429 error"
+    ]
+  },
+  {
+    "id": 48,
+    "query": "How are components chained together in LCEL?",
+    "doc": "07_groq_langchain.md",
+    "evidence": [
+      "pipe operator"
+    ]
+  },
+  {
+    "id": 49,
+    "query": "How do I insert a variable-length chat history into a prompt template?",
+    "doc": "07_groq_langchain.md",
+    "evidence": [
+      "messagesplaceholder inserts"
+    ]
+  },
+  {
+    "id": 50,
+    "query": "What does a temperature close to zero do?",
+    "doc": "07_groq_langchain.md",
+    "evidence": [
+      "deterministic, factual answers"
+    ]
+  },
+  {
+    "id": 51,
+    "query": "What environment variable stores the Groq key?",
+    "doc": "07_groq_langchain.md",
+    "evidence": [
+      "groq_api_key"
+    ]
+  },
+  {
+    "id": 52,
+    "query": "How many bytes of a password does bcrypt actually read?",
+    "doc": "08_password_security.md",
+    "evidence": [
+      "first 72 bytes"
+    ]
+  },
+  {
+    "id": 53,
+    "query": "Why does a random salt matter?",
+    "doc": "08_password_security.md",
+    "evidence": [
+      "rainbow tables"
+    ]
+  },
+  {
+    "id": 54,
+    "query": "What bcrypt cost factor is typical?",
+    "doc": "08_password_security.md",
+    "evidence": [
+      "cost of 12"
+    ]
+  },
+  {
+    "id": 55,
+    "query": "Why should login errors be vague?",
+    "doc": "08_password_security.md",
+    "evidence": [
+      "same generic message"
+    ]
+  },
+  {
+    "id": 56,
+    "query": "Which algorithm won the Password Hashing Competition?",
+    "doc": "08_password_security.md",
+    "evidence": [
+      "argon2 won"
+    ]
+  },
+  {
+    "id": 57,
+    "query": "Why don't threads make CPU-heavy Python code faster?",
+    "doc": "09_python_concurrency_performance.md",
+    "evidence": [
+      "only one thread to execute python bytecode"
+    ]
+  },
+  {
+    "id": 58,
+    "query": "Which executor should I use for CPU-bound parallel work?",
+    "doc": "09_python_concurrency_performance.md",
+    "evidence": [
+      "processpoolexecutor"
+    ]
+  },
+  {
+    "id": 59,
+    "query": "Why report the 95th percentile of latency?",
+    "doc": "09_python_concurrency_performance.md",
+    "evidence": [
+      "95th percentile"
+    ]
+  },
+  {
+    "id": 60,
+    "query": "Which function is best for timing short intervals?",
+    "doc": "09_python_concurrency_performance.md",
+    "evidence": [
+      "time.perf_counter"
+    ]
+  },
+  {
+    "id": 61,
+    "query": "What kind of arguments does lru_cache support?",
+    "doc": "09_python_concurrency_performance.md",
+    "evidence": [
+      "hashable arguments"
+    ]
+  },
+  {
+    "id": 62,
+    "query": "Why copy requirements.txt before the rest of the code in a Dockerfile?",
+    "doc": "10_docker_deployment.md",
+    "evidence": [
+      "does not trigger a fresh pip install"
+    ]
+  },
+  {
+    "id": 63,
+    "query": "How do I keep the vector database when a container is deleted?",
+    "doc": "10_docker_deployment.md",
+    "evidence": [
+      "mount a volume"
+    ]
+  },
+  {
+    "id": 64,
+    "query": "How does the app container find the MySQL container?",
+    "doc": "10_docker_deployment.md",
+    "evidence": [
+      "by service name"
+    ]
+  },
+  {
+    "id": 65,
+    "query": "Why set the server address to 0.0.0.0 in a container?",
+    "doc": "10_docker_deployment.md",
+    "evidence": [
+      "0.0.0.0 inside the container"
+    ]
+  },
+  {
+    "id": 66,
+    "query": "How do we avoid recalling something already in the recent messages?",
+    "doc": "11_chatbot_memory_design.md",
+    "evidence": [
+      "already present in the short-term window"
+    ]
+  },
+  {
+    "id": 67,
+    "query": "How are user facts detected cheaply before calling the model?",
+    "doc": "11_chatbot_memory_design.md",
+    "evidence": [
+      "self-disclosure cues"
+    ]
+  },
+  {
+    "id": 68,
+    "query": "How should I test that memory works across chats?",
+    "doc": "11_chatbot_memory_design.md",
+    "evidence": [
+      "state a fact in one chat"
+    ]
+  },
+  {
+    "id": 69,
+    "query": "Why keep uploaded documents in a separate collection from chat memory?",
+    "doc": "11_chatbot_memory_design.md",
+    "evidence": [
+      "conversational noise"
+    ]
+  },
+  {
+    "id": 70,
+    "query": "What privacy controls should users get over memory?",
+    "doc": "11_chatbot_memory_design.md",
+    "evidence": [
+      "a button to forget everything"
+    ]
+  }
+]

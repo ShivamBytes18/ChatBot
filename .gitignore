@@ -25,3 +25,7 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Tests / evaluation output
+.pytest_cache/
+evaluation/results/*.json
